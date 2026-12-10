@@ -2,6 +2,7 @@
 
 ## Product
 Read docs/PRD.md for what we're building. Region is UAE (AED) or India (INR).
+All model prompts live in docs/PROMPTS.md. Do not rewrite them without asking. Follow the Responsible AI section
 
 ## Tech stack
 - Next.js with TypeScript, Tailwind CSS
